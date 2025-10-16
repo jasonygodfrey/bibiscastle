@@ -1,0 +1,11 @@
+Model Information:
+* title:	Forest
+* source:	https://sketchfab.com/3d-models/forest-9f331078f14448369b024febfff3000a
+* author:	Pasha (https://sketchfab.com/Pasha.)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Forest" (https://sketchfab.com/3d-models/forest-9f331078f14448369b024febfff3000a) by Pasha (https://sketchfab.com/Pasha.) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

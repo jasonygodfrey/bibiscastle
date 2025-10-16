@@ -1,0 +1,11 @@
+Model Information:
+* title:	Chinese Dragon with skeletal animation
+* source:	https://sketchfab.com/3d-models/chinese-dragon-with-skeletal-animation-b77dd17c4cac45bf9e72e90806af4984
+* author:	haber_n (https://sketchfab.com/haber_n)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Chinese Dragon with skeletal animation" (https://sketchfab.com/3d-models/chinese-dragon-with-skeletal-animation-b77dd17c4cac45bf9e72e90806af4984) by haber_n (https://sketchfab.com/haber_n) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
